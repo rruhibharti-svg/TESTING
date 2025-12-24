@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@600&family=Poppins&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#050510;color:#fff;font-family:Poppins}
+
+#entry{
+position:fixed;inset:0;background:#050510;
+display:flex;align-items:center;justify-content:center;
+z-index:9999;animation:hide 3s forwards
+}
+@keyframes hide{0%,80%{opacity:1}100%{opacity:0;visibility:hidden}}
+.entry-text{font-family:Orbitron;font-size:32px;color:#00f2ff;
+text-shadow:0 0 25px #00f2ff}
+
+.card{
+max-width:420px;margin:90px auto;padding:25px;
+background:#0a0a15;border-radius:12px;
+box-shadow:0 0 25px rgba(0,242,255,.3);text-align:center
+}
+input,button{
+width:100%;padding:12px;margin-top:12px;
+border-radius:6px;border:none
+}
+input{background:#050510;color:#fff;border:1px solid #333}
+button{
+background:linear-gradient(90deg,#00dbde,#fc00ff);
+color:#fff;font-family:Orbitron;cursor:pointer
+}
+button:hover{box-shadow:0 0 20px #00dbde}
+.brand{font-family:Orbitron;color:#00f2ff;margin-top:10px}
+.footer{margin-top:10px;font-size:12px;opacity:.7}
+
+table{width:100%;font-size:12px;margin-top:15px}
+th,td{padding:6px;border-bottom:1px solid #222}
+tr:hover{background:#0f0f1f}
